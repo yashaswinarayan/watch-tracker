@@ -153,7 +153,7 @@
     "title": "DWC Rubber Strap (Havelock 20mm)",
     "handle": "dwc-rubber-strap",
     "price": "999.00",
-    "available": false
+    "available": true
   },
   "47096559632533": {
     "title": "DWC Rubber Strap (Havelock 22mm)",
@@ -213,7 +213,7 @@
     "title": "DWC HAVELOCK BRACELET (20mm)",
     "handle": "dwc-havelock-bracelet",
     "price": "2099.00",
-    "available": false
+    "available": true
   },
   "46295799398549": {
     "title": "DWC HAVELOCK BRACELET (22mm)",
@@ -333,49 +333,49 @@
     "title": "DWC Havelock (8215) (Black / Rubber Strap)",
     "handle": "dwc-havelock",
     "price": "9999.00",
-    "available": true
+    "available": false
   },
   "44867702784149": {
     "title": "DWC Havelock (8215) (Black / Bracelet)",
     "handle": "dwc-havelock",
     "price": "10999.00",
-    "available": true
+    "available": false
   },
   "46283870208149": {
     "title": "DWC Havelock (8215) (Blue / Rubber Strap)",
     "handle": "dwc-havelock",
     "price": "9999.00",
-    "available": true
+    "available": false
   },
   "44867702816917": {
     "title": "DWC Havelock (8215) (Blue / Bracelet)",
     "handle": "dwc-havelock",
     "price": "10999.00",
-    "available": true
+    "available": false
   },
   "47388320399509": {
     "title": "DWC Havelock (8215) (Gradient Aqua / Rubber Strap)",
     "handle": "dwc-havelock",
     "price": "9999.00",
-    "available": true
+    "available": false
   },
   "47388320432277": {
     "title": "DWC Havelock (8215) (Gradient Aqua / Bracelet)",
     "handle": "dwc-havelock",
     "price": "10999.00",
-    "available": true
+    "available": false
   },
   "46283870273685": {
     "title": "DWC Havelock (8215) (Gray / Rubber Strap)",
     "handle": "dwc-havelock",
     "price": "9999.00",
-    "available": true
+    "available": false
   },
   "46283870240917": {
     "title": "DWC Havelock (8215) (Gray / Bracelet)",
     "handle": "dwc-havelock",
     "price": "10999.00",
-    "available": true
+    "available": false
   },
   "46283870339221": {
     "title": "DWC Havelock (8215) (Green / Rubber Strap)",
