@@ -51,7 +51,7 @@
     "title": "DWC HAVELOCK (9039) (Blue / Steel Bracelet)",
     "handle": "dwc-havelock-9039",
     "price": "18499.00",
-    "available": false
+    "available": true
   },
   "47388312502421": {
     "title": "DWC HAVELOCK (9039) (Green / Rubber Strap)",
@@ -63,7 +63,7 @@
     "title": "DWC HAVELOCK (9039) (Green / Steel Bracelet)",
     "handle": "dwc-havelock-9039",
     "price": "18499.00",
-    "available": false
+    "available": true
   },
   "47388312567957": {
     "title": "DWC HAVELOCK (9039) (Black / Rubber Strap)",
@@ -249,19 +249,19 @@
     "title": "DWC EchoStar (Black)",
     "handle": "dwc-echostar",
     "price": "14999.00",
-    "available": false
+    "available": true
   },
   "45998995767445": {
     "title": "DWC EchoStar (Blue)",
     "handle": "dwc-echostar",
     "price": "14999.00",
-    "available": false
+    "available": true
   },
   "45998995800213": {
     "title": "DWC EchoStar (Green)",
     "handle": "dwc-echostar",
     "price": "14999.00",
-    "available": false
+    "available": true
   },
   "46606910849173": {
     "title": "DWC TRIPLE CROWN (White)",
