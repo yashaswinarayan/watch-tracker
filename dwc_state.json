@@ -255,7 +255,7 @@
     "title": "DWC EchoStar (Blue)",
     "handle": "dwc-echostar",
     "price": "14999.00",
-    "available": true
+    "available": false
   },
   "45998995800213": {
     "title": "DWC EchoStar (Green)",
@@ -267,13 +267,13 @@
     "title": "DWC TRIPLE CROWN (White)",
     "handle": "dwc-triple-crown",
     "price": "6499.00",
-    "available": true
+    "available": false
   },
   "45883590639765": {
     "title": "DWC TRIPLE CROWN (Green)",
     "handle": "dwc-triple-crown",
     "price": "6499.00",
-    "available": true
+    "available": false
   },
   "46606910816405": {
     "title": "DWC TRIPLE CROWN (Navy)",
