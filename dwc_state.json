@@ -1,4 +1,22 @@
 {
+  "47560885174421": {
+    "title": "Test (variant 1)",
+    "handle": "test-1",
+    "price": "1.00",
+    "available": true
+  },
+  "47560885207189": {
+    "title": "Test (2)",
+    "handle": "test-1",
+    "price": "1.00",
+    "available": true
+  },
+  "47560885239957": {
+    "title": "Test (3)",
+    "handle": "test-1",
+    "price": "1.00",
+    "available": true
+  },
   "47545345605781": {
     "title": "test",
     "handle": "test",
